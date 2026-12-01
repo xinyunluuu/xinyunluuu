@@ -9,7 +9,6 @@
 
 ## What I work on
 
-- **Reliable AI** — systems that are useful, inspectable, and grounded in evidence.
 - **Operations research** — optimization, decision support, and agent workflows.
 - **Financial intelligence** — data pipelines and models for research and analysis.
 - **Product engineering** — small, focused tools that make complex work easier.
