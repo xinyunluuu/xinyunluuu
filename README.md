@@ -19,7 +19,6 @@
 | Project | What it is | Stack |
 | --- | --- | --- |
 | [Little Days](https://github.com/xinyunluuu/little-days) | Local-first daily scrapbook with editable collage layouts, PNG export, and your own AI API. | JavaScript · PWA |
-| [Go-Hybrid](https://github.com/xinyunluuu/Go-Hybrid) | A Go-compatible language experiment with compiler-enforced ownership and sendability. | Rust |
 | [mianjing-keeper](https://github.com/xinyunluuu/mianjing-keeper) | Open-source interview knowledge base and study assistant. | HTML · JavaScript |
 
 ## Toolkit
