@@ -21,13 +21,13 @@ I’m interested in AI agents and reinforcement learning, particularly their app
 
 ## Experience
 
-<img src="https://xinyunluuu.github.io/assets/brands/ubiquant.png" height="18" alt=""> **Agent Engineering Intern, Ubiquant Investment** (Jun–Nov 2026) · Worked on multi-agent workflows for production monitoring and built a fund flow allocation module for portfolio management.
+<img src="assets/ubiquant-icon.png" width="18" height="18" alt=""> **Agent Engineering Intern, [Ubiquant Investment](https://www.ubiquant.com/website/en)** (Jun–Nov 2026) · Worked on multi-agent workflows for production monitoring and built a fund flow allocation module for portfolio management.
 
-<img src="https://xinyunluuu.github.io/assets/brands/ruitian.png" height="18" alt=""> **LLM Algorithm Intern, Ruitian Capital** (Dec 2025–May 2026) · Agentic RL, synthetic data curation, and LLM post-training.
+<img src="https://xinyunluuu.github.io/assets/brands/ruitian.png" width="18" height="18" alt=""> **LLM Algorithm Intern, [Ruitian Capital](https://www.ruitiancapital.com/)** (Dec 2025–May 2026) · Agentic RL, synthetic data curation, and LLM post-training.
 
-<img src="https://xinyunluuu.github.io/assets/brands/luoshu.png" height="18" alt=""> **Quantitative Research Intern, Luoshu Investments** (Aug–Nov 2025) · High-frequency data and factor research.
+<img src="assets/luoshu-icon.png" width="18" height="18" alt=""> **Quantitative Research Intern, [Luoshu Investments](https://www.luoshu.com/)** (Aug–Nov 2025) · High-frequency data and factor research.
 
-<img src="https://xinyunluuu.github.io/assets/brands/alphapai.svg" height="18" alt=""> **LLM Algorithm Intern, Rabyte Technology (Alpha派 R&D)** (Jan–Mar 2025) · Multimodal table reconstruction and numerical retrieval.
+<img src="https://xinyunluuu.github.io/assets/brands/alphapai.svg" width="18" height="18" alt=""> **LLM Algorithm Intern, [Rabyte Technology](https://rabyte.cn/) (Alpha派 R&D)** (Jan–Mar 2025) · Multimodal table reconstruction and numerical retrieval.
 
 ## Toolkit
 
