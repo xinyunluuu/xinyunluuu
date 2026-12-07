@@ -15,6 +15,7 @@ I’m interested in AI agents and reinforcement learning, particularly their app
 
 | Project | What it is | Stack |
 | --- | --- | --- |
+| [LoopOR](https://github.com/xinyunluuu/LoopOR) | A dual-loop workspace agent for building, revising, and explaining industrial optimization models. | Python · React · HiGHS |
 | [OR-Space](https://github.com/0xzhouchenyu/OR-Space) | A benchmark with 300 executable workspace tasks for building, revising, and explaining industrial optimization models. [Hugging Face dataset](https://huggingface.co/datasets/Chenyu-Zhou/OR-Space) · [arXiv paper](https://arxiv.org/abs/2605.28158) | Python · PuLP |
 | [Little Days](https://github.com/xinyunluuu/little-days) | Local-first daily scrapbook with editable collage layouts, PNG export, and your own AI API. | JavaScript · PWA |
 | [mianjing-keeper](https://github.com/xinyunluuu/mianjing-keeper) | Open-source interview knowledge base and study assistant. | HTML · JavaScript |
