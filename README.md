@@ -1,29 +1,43 @@
-# Xinyun Lu (卢欣芸)
+# Hi, I'm Xinyun Lu 👋
 
 ## [Personal website · xinyunluuu.github.io](https://xinyunluuu.github.io/)
 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-xinyun--lu--06838a339-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/xinyun-lu-06838a339/)
+[![Profile views](https://komarev.com/ghpvc/?username=xinyunluuu&style=flat-square&color=blue)](https://github.com/xinyunluuu)
+
 ![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=3200&pause=900&color=2563EB&center=true&vCenter=true&width=940&lines=AI+Agents+%C2%B7+Quantitative+Investing+%C2%B7+Financial+Intelligence+%C2%B7+Optimization;Turning+research+ideas+into+useful+tools)
 
-I’m a finance master’s student at Shanghai Jiao Tong University, affiliated with Antai College of Economics and Management and the [Institute of Intelligent Computing](https://iic.sjtu.edu.cn/). My research interests are AI agents and reinforcement learning for financial decision-making, quantitative investing, and operations research.
+## Research interests
 
-[LinkedIn](https://www.linkedin.com/in/xinyun-lu-06838a339/) · [RedNote](https://www.rednote.com/user/profile/62ac594b000000001b0273eb)
+I’m interested in AI agents and reinforcement learning, particularly their applications in financial decision-making, quantitative investing, and operations research.
 
-## Internships
+## Featured projects
 
-| Company | Role and technical focus |
-| --- | --- |
-| <img src="https://xinyunluuu.github.io/assets/brands/ubiquant.png" width="23" alt=""> [Ubiquant Investment](https://www.ubiquant.com/website/en) | **Agent Engineering Intern** · Jun–Nov 2026<br>Multi-agent orchestration, agent skills, mixed-integer optimization |
-| <img src="https://xinyunluuu.github.io/assets/brands/ruitian.png" width="23" alt=""> [Ruitian Capital](https://www.ruitiancapital.com/) | **LLM Algorithm Intern** · Dec 2025–May 2026<br>Agentic RL, synthetic data curation, LLM post-training |
-| <img src="https://xinyunluuu.github.io/assets/brands/luoshu.png" width="59" alt=""> [Luoshu Investments](https://www.luoshu.com/) | **Quantitative Research Intern** · Aug–Nov 2025<br>High-frequency data, RL-based factor mining, out-of-sample validation |
-| <img src="https://xinyunluuu.github.io/assets/brands/alphapai.svg" width="23" alt=""> [Rabyte Technology](https://rabyte.cn/) | **LLM Algorithm Intern, Alpha派 R&D** · Jan–Mar 2025<br>Multimodal document parsing, table reconstruction, vector retrieval and reranking |
+| Project | What it is | Stack |
+| --- | --- | --- |
+| [OR-Space](https://github.com/0xzhouchenyu/OR-Space) | A benchmark with 300 executable workspace tasks for building, revising, and explaining industrial optimization models. [Hugging Face dataset](https://huggingface.co/datasets/Chenyu-Zhou/OR-Space) · [arXiv paper](https://arxiv.org/abs/2605.28158) | Python · PuLP |
+| [Little Days](https://github.com/xinyunluuu/little-days) | Local-first daily scrapbook with editable collage layouts, PNG export, and your own AI API. | JavaScript · PWA |
+| [mianjing-keeper](https://github.com/xinyunluuu/mianjing-keeper) | Open-source interview knowledge base and study assistant. | HTML · JavaScript |
 
-## Selected research
+## Experience
 
-- **OR-Space** · Co-author on a benchmark of 300 executable tasks for building, revising, and explaining industrial optimization models. [Paper](https://arxiv.org/abs/2605.28158) · [Code](https://github.com/0xzhouchenyu/OR-Space) · [Dataset](https://huggingface.co/datasets/Chenyu-Zhou/OR-Space)
-- **LoopOR** · A versioned workspace agent that revises optimization models using solver feedback.
-- **[Denoised Conformal Alignment](https://arxiv.org/abs/2607.03161)** · A conformal method for selecting reliable treatment-effect predictions.
+**Agent Engineering Intern, Ubiquant Investment** (Jun–Nov 2026) · Worked on multi-agent workflows for production monitoring and built a fund flow allocation module for portfolio management.
 
-## Open-source projects
+I also worked on agentic RL at **Ruitian Capital**, high-frequency factor research at **Luoshu Investments**, and document intelligence at **Rabyte Technology (Alpha派)**.
 
-- **[Little Days](https://github.com/xinyunluuu/little-days)** · A local-first scrapbook with editable collages and PNG export.
-- **[mianjing-keeper](https://github.com/xinyunluuu/mianjing-keeper)** · An open-source knowledge base for organizing interview notes.
+## Toolkit
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=111827)
+![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white)
+![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=github-actions&logoColor=white)
+
+## GitHub snapshot
+
+![Xinyun's GitHub stats](https://github-readme-stats.vercel.app/api?username=xinyunluuu&show_icons=true&hide_border=true&include_all_commits=true&count_private=true&theme=transparent)
+![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=xinyunluuu&layout=compact&hide_border=true&theme=transparent)
+
+---
+
+If you are working on trustworthy AI, optimization, or useful developer tools, feel free to connect.
