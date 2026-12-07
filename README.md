@@ -2,6 +2,8 @@
 
 [![Personal website · xinyunluuu.github.io](https://img.shields.io/static/v1?label=Personal+website&message=xinyunluuu.github.io&color=2563EB&labelColor=173466&style=for-the-badge&logo=githubpages&logoColor=white)](https://xinyunluuu.github.io/)
 
+🌐 [Personal website · xinyunluuu.github.io](https://xinyunluuu.github.io/)
+
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-xinyun--lu--06838a339-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/xinyun-lu-06838a339/)
 [![Profile views](https://komarev.com/ghpvc/?username=xinyunluuu&style=flat-square&color=blue)](https://github.com/xinyunluuu)
 
