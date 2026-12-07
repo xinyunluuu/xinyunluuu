@@ -3,7 +3,7 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-xinyun--lu--06838a339-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/xinyun-lu-06838a339/)
 [![Profile views](https://komarev.com/ghpvc/?username=xinyunluuu&style=flat-square&color=blue)](https://github.com/xinyunluuu)
 
-![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=3200&pause=900&color=2563EB&center=true&vCenter=true&width=760&lines=AI+Agents+%C2%B7+Reinforcement+Learning+%C2%B7+Optimization;Turning+research+ideas+into+useful+tools)
+![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=3200&pause=900&color=2563EB&center=true&vCenter=true&width=760&lines=AI+Agents+%C2%B7+Quantitative+Investing+%C2%B7+Financial+Intelligence;Turning+research+ideas+into+useful+tools)
 
 ## Research interests
 
