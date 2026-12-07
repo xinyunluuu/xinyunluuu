@@ -1,24 +1,25 @@
 # Hi, I'm Xinyun Lu 👋
 
-> Building reliable AI systems where operations research, data, and product engineering meet.
-
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-xinyun--lu--06838a339-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/xinyun-lu-06838a339/)
 [![Profile views](https://komarev.com/ghpvc/?username=xinyunluuu&style=flat-square&color=blue)](https://github.com/xinyunluuu)
 
-![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=3200&pause=900&color=2563EB&center=true&vCenter=true&width=760&lines=Reliable+AI+%C2%B7+Operations+Research+%C2%B7+Financial+Intelligence;Turning+research+ideas+into+useful+tools)
+![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=3200&pause=900&color=2563EB&center=true&vCenter=true&width=760&lines=AI+Agents+%C2%B7+Reinforcement+Learning+%C2%B7+Optimization;Turning+research+ideas+into+useful+tools)
 
-## What I work on
+## Research interests
 
-- **Operations research** — optimization, decision support, and agent workflows.
-- **Financial intelligence** — data pipelines and models for research and analysis.
-- **Product engineering** — small, focused tools that make complex work easier.
+I’m interested in AI agents and reinforcement learning, particularly their applications in financial decision-making, quantitative investing, and operations research.
 
 ## Featured projects
 
 | Project | What it is | Stack |
 | --- | --- | --- |
+| [OR-Space](https://github.com/0xzhouchenyu/OR-Space) | A benchmark with 300 executable workspace tasks for building, revising, and explaining industrial optimization models. [Hugging Face dataset](https://huggingface.co/datasets/Chenyu-Zhou/OR-Space) · [arXiv paper](https://arxiv.org/abs/2605.28158) | Python · PuLP |
 | [Little Days](https://github.com/xinyunluuu/little-days) | Local-first daily scrapbook with editable collage layouts, PNG export, and your own AI API. | JavaScript · PWA |
 | [mianjing-keeper](https://github.com/xinyunluuu/mianjing-keeper) | Open-source interview knowledge base and study assistant. | HTML · JavaScript |
+
+## Experience
+
+**Agent Engineering Intern, Ubiquant Investment** (Jun–Nov 2026) · Worked on multi-agent workflows for production monitoring and built a fund flow allocation module for portfolio management.
 
 ## Toolkit
 
